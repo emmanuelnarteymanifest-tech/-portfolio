@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Emmanuel Nartey | Professional Portfolio</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    background:
+    linear-gradient(rgba(5,10,20,0.86), rgba(5,10,20,0.93)),
+    url('https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1400&auto=format&fit=crop');
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:25px;
+
+    color:white;
+
+}
+
+/* MAIN CONTAINER */
+
+.container{
+
+    width:100%;
+    max-width:1250px;
+
+    background:rgba(12,18,30,0.95);
+
+    border-radius:35px;
+
+    overflow:hidden;
+
+    display:grid;
+
+    grid-template-columns:380px 1fr;
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(12px);
+
+    box-shadow:
+    0 0 40px rgba(0,0,0,0.45);
+
+}
+
+/* LEFT SIDE */
+
+.left-side{
+
+    background:
+    linear-gradient(180deg,#0f172a,#1e293b,#2563eb);
+
+    padding:45px 28px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+    text-align:center;
+
+}
+
+/* PROFILE IMAGE */
+
+.profile-image{
+
+    width:240px;
+
+    height:240px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    object-position:top;
+
+    border:6px solid white;
+
+    padding:5px;
+
+    margin:auto;
+
+    background:white;
+
+    box-shadow:
+    0 0 25px rgba(255,255,255,0.35);
+
+    transition:0.5s ease;
+
+    cursor:pointer;
+
+}
+
+.profile-image:hover{
+
+    transform:scale(1.05);
+
+    box-shadow:
+    0 0 25px white,
+    0 0 60px rgba(255,255,255,0.65);
+
+}
+
+/* NAME */
+
+.name{
+
+    margin-top:25px;
+
+    font-size:34px;
+
+    font-weight:bold;
+
+    line-height:1.3;
+
+}
+
+/* PROFESSION */
+
+.profession{
+
+    margin-top:12px;
+
+    font-size:14px;
+
+    letter-spacing:4px;
+
+    color:#bfdbfe;
+
+    font-weight:bold;
+
+}
+
+/* CONTACT */
+
+.contact-box{
+
+    margin-top:30px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:18px;
+
+}
+
+.contact-box a{
+
+    width:55px;
+
+    height:55px;
+
+    background:white;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-decoration:none;
+
+    color:#2563eb;
+
+    font-size:20px;
+
+    transition:0.3s;
+
+}
+
+.contact-box a:hover{
+
+    background:#0f172a;
+
+    color:white;
+
+    transform:translateY(-5px) scale(1.05);
+
+}
+
+/* INFO AREA */
+
+.info-area{
+
+    margin-top:35px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+/* INFO CARD */
+
+.info-card{
+
+    background:rgba(255,255,255,0.08);
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    border-radius:18px;
+
+    padding:18px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    text-align:left;
+
+    transition:0.3s;
+
+}
+
+.info-card:hover{
+
+    transform:translateX(5px);
+
+    background:rgba(255,255,255,0.15);
+
+}
+
+/* ICON */
+
+.info-card i{
+
+    width:45px;
+
+    height:45px;
+
+    background:rgba(255,255,255,0.12);
+
+    border-radius:12px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:18px;
+
+    color:#93c5fd;
+
+}
+
+/* INFO TEXT */
+
+.info-text h3{
+
+    font-size:15px;
+
+    margin-bottom:5px;
+
+}
+
+.info-text p{
+
+    font-size:13px;
+
+    line-height:1.6;
+
+    color:#e5e7eb;
+
+}
+
+/* BUTTON */
+
+.profile-link{
+
+    text-decoration:none;
+
+}
+
+.profile-btn{
+
+    margin-top:35px;
+
+    width:100%;
+
+    background:white;
+
+    border:none;
+
+    padding:16px;
+
+    border-radius:30px;
+
+    font-size:15px;
+
+    font-weight:bold;
+
+    color:#2563eb;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+.profile-btn:hover{
+
+    background:#0f172a;
+
+    color:white;
+
+    transform:scale(1.03);
+
+}
+
+/* RIGHT SIDE */
+
+.right-side{
+
+    padding:45px 40px;
+
+}
+
+/* TITLE */
+
+.top-title{
+
+    font-size:38px;
+
+    color:#60a5fa;
+
+    margin-bottom:15px;
+
+    letter-spacing:3px;
+
+}
+
+/* DESCRIPTION */
+
+.description{
+
+    color:#d1d5db;
+
+    line-height:1.9;
+
+    margin-bottom:35px;
+
+    font-size:15px;
+
+}
+
+/* CONTENT GRID */
+
+.content-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:22px;
+
+}
+
+/* CONTENT CARD */
+
+.content-card{
+
+    background:rgba(255,255,255,0.04);
+
+    border:1px solid rgba(255,255,255,0.06);
+
+    border-radius:22px;
+
+    padding:28px 22px;
+
+    transition:0.4s;
+
+    cursor:pointer;
+
+}
+
+.content-card:hover{
+
+    transform:translateY(-10px);
+
+    background:
+    linear-gradient(135deg,#2563eb,#1d4ed8);
+
+    box-shadow:
+    0 0 25px rgba(37,99,235,0.45);
+
+}
+
+/* ICON */
+
+.content-card i{
+
+    font-size:38px;
+
+    color:#60a5fa;
+
+    margin-bottom:18px;
+
+    transition:0.3s;
+
+}
+
+.content-card:hover i{
+
+    color:white;
+
+}
+
+/* CARD TITLE */
+
+.content-card h3{
+
+    margin-bottom:10px;
+
+    font-size:18px;
+
+}
+
+/* CARD TEXT */
+
+.content-card p{
+
+    color:#d1d5db;
+
+    line-height:1.7;
+
+    font-size:14px;
+
+}
+
+.content-card:hover p{
+
+    color:white;
+
+}
+
+/* MOBILE */
+
+@media(max-width:950px){
+
+    .container{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .left-side{
+
+        padding:35px 22px;
+
+    }
+
+    .right-side{
+
+        padding:35px 22px;
+
+    }
+
+    .profile-image{
+
+        width:200px;
+
+        height:200px;
+
+    }
+
+    .name{
+
+        font-size:28px;
+
+    }
+
+    .top-title{
+
+        font-size:30px;
+
+        text-align:center;
+
+    }
+
+    .description{
+
+        text-align:center;
+
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- LEFT SIDE -->
+
+    <div class="left-side">
+
+        <div>
+
+            <img src="photo_2026-05-26_16-08-19.jpg"
+            alt="Emmanuel Nartey"
+            class="profile-image">
+
+            <h1 class="name">
+
+                EMMANUEL<br>NARTEY
+
+            </h1>
+
+            <p class="profession">
+
+                WEB DEVELOPER
+
+            </p>
+
+            <!-- CONTACTS -->
+
+            <div class="contact-box">
+
+                <a href="mailto:emmanuelnarteymanifest@gmail.com"
+                title="Send Email">
+
+                    <i class="fas fa-envelope"></i>
+
+                </a>
+
+                <a href="https://wa.me/233558132640"
+                target="_blank"
+                title="Chat Emmanuel Nartey on WhatsApp">
+
+                    <i class="fab fa-whatsapp"></i>
+
+                </a>
+
+            </div>
+
+            <!-- PROFESSIONAL INFO -->
+
+            <div class="info-area">
+
+                <div class="info-card">
+
+                    <i class="fas fa-code"></i>
+
+                    <div class="info-text">
+
+                        <h3>Frontend Development</h3>
+
+                        <p>
+                            Building modern responsive websites
+                            with attractive user interfaces.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="info-card">
+
+                    <i class="fas fa-laptop-code"></i>
+
+                    <div class="info-text">
+
+                        <h3>Responsive Web Design</h3>
+
+                        <p>
+                            Designing professional websites
+                            for mobile and desktop devices.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="info-card">
+
+                    <i class="fas fa-globe"></i>
+
+                    <div class="info-text">
+
+                        <h3>Creative Solutions</h3>
+
+                        <p>
+                            Creating innovative portfolio and
+                            business web applications.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- BUTTON -->
+
+            <a href="about.html" class="profile-link">
+
+                <button class="profile-btn">
+
+                    VIEW PROFILE
+
+                </button>
+
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+
+    <div class="right-side">
+
+        <h1 class="top-title">
+
+            PROFESSIONAL PORTFOLIO
+
+        </h1>
+
+        <p class="description">
+
+            Welcome to Emmanuel Nartey’s professional portfolio.
+            This portfolio presents web development skills,
+            educational activities, projects, teaching experiences,
+            lesson materials, and professional growth in a modern,
+            organized, and visually appealing design.
+
+        </p>
+
+        <!-- CONTENT GRID -->
+
+        <div class="content-grid">
+
+            <!-- ABOUT -->
+
+            <div class="content-card"
+            onclick="window.location.href='about.html'">
+
+                <i class="fas fa-user"></i>
+
+                <h3>About Me</h3>
+
+                <p>
+                    Personal profile, background, and career overview.
+                </p>
+
+            </div>
+
+            <!-- TEACHING PHILOSOPHY -->
+
+            <div class="content-card"
+            onclick="window.location.href='teaching-philosophy.html'">
+
+                <i class="fas fa-book-open"></i>
+
+                <h3>Teaching Philosophy</h3>
+
+                <p>
+                    Educational beliefs and teaching approaches.
+                </p>
+
+            </div>
+
+            <!-- REFLECTIVE PRACTICE -->
+
+            <div class="content-card"
+            onclick="window.location.href='reflective-practice.html'">
+
+                <i class="fas fa-lightbulb"></i>
+
+                <h3>Reflective Practice</h3>
+
+                <p>
+                    Reflection on teaching practice and development.
+                </p>
+
+            </div>
+
+            <!-- CV -->
+
+            <div class="content-card"
+            onclick="window.location.href='cv.html'">
+
+                <i class="fas fa-file"></i>
+
+                <h3>Curriculum Vitae</h3>
+
+                <p>
+                    Qualifications, achievements, and experiences.
+                </p>
+
+            </div>
+
+            <!-- INTERNSHIP -->
+
+            <div class="content-card"
+            onclick="window.location.href='internship-record.html'">
+
+                <i class="fas fa-briefcase"></i>
+
+                <h3>Internship Record</h3>
+
+                <p>
+                    Internship experiences and practical activities.
+                </p>
+
+            </div>
+
+            <!-- LESSON NOTES -->
+
+            <div class="content-card"
+            onclick="window.location.href='lesson-notes.html'">
+
+                <i class="fas fa-pen"></i>
+
+                <h3>Lesson Notes</h3>
+
+                <p>
+                    Lesson preparation and classroom materials.
+                </p>
+
+            </div>
+
+            <!-- PHOTOS & VIDEOS -->
+
+            <div class="content-card"
+            onclick="window.location.href='photos-videos.html'">
+
+                <i class="fas fa-image"></i>
+
+                <h3>Photos & Videos</h3>
+
+                <p>
+                    Educational activities and media presentation.
+                </p>
+
+            </div>
+
+            <!-- TLMS -->
+
+            <div class="content-card"
+            onclick="window.location.href='tlms.html'">
+
+                <i class="fas fa-chalkboard"></i>
+
+                <h3>TLM's</h3>
+
+                <p>
+                    Teaching and learning materials presentation.
+                </p>
+
+            </div>
+
+            <!-- EXERCISE -->
+
+            <div class="content-card"
+            onclick="window.location.href='exercise-class-test.html'">
+
+                <i class="fas fa-file-alt"></i>
+
+                <h3>Exercise & Class Test</h3>
+
+                <p>
+                    Student exercises, tests, and assessments.
+                </p>
+
+            </div>
+
+            <!-- EXAMINATION -->
+
+            <div class="content-card"
+            onclick="window.location.href='examination-marking-scheme.html'">
+
+                <i class="fas fa-graduation-cap"></i>
+
+                <h3>Examinations</h3>
+
+                <p>
+                    Examination papers and marking schemes.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

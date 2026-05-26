@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lesson Notes | Emmanuel Nartey</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+
+    background:
+    linear-gradient(rgba(4,8,20,0.88), rgba(4,8,20,0.94)),
+    url('https://images.unsplash.com/photo-1513258496099-48168024aec0?q=80&w=1400&auto=format&fit=crop');
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    min-height:100vh;
+
+    padding:25px;
+
+    color:white;
+
+}
+
+/* MAIN CONTAINER */
+
+.container{
+
+    width:100%;
+    max-width:1300px;
+
+    margin:auto;
+
+    background:rgba(10,16,28,0.95);
+
+    border-radius:35px;
+
+    overflow:hidden;
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(12px);
+
+    box-shadow:
+    0 0 40px rgba(0,0,0,0.45);
+
+}
+
+/* HEADER */
+
+.header{
+
+    padding:55px 40px;
+
+    text-align:center;
+
+    background:
+    linear-gradient(135deg,#2563eb,#1d4ed8);
+
+}
+
+.header h1{
+
+    font-size:42px;
+
+    letter-spacing:4px;
+
+    margin-bottom:18px;
+
+}
+
+.header p{
+
+    max-width:850px;
+
+    margin:auto;
+
+    line-height:1.9;
+
+    color:#e5e7eb;
+
+    font-size:15px;
+
+}
+
+/* CONTENT */
+
+.content{
+
+    padding:45px;
+
+}
+
+/* SECTION TITLE */
+
+.section-title{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:30px;
+
+    color:#60a5fa;
+
+    font-size:30px;
+
+}
+
+.section-title i{
+
+    width:60px;
+
+    height:60px;
+
+    background:rgba(37,99,235,0.15);
+
+    border-radius:16px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:24px;
+
+}
+
+/* DESCRIPTION */
+
+.description{
+
+    color:#d1d5db;
+
+    line-height:2;
+
+    margin-bottom:35px;
+
+    font-size:15px;
+
+}
+
+/* GALLERY */
+
+.gallery{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+
+}
+
+/* CARD */
+
+.image-card{
+
+    background:rgba(255,255,255,0.04);
+
+    border:1px solid rgba(255,255,255,0.06);
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    transition:0.4s;
+
+}
+
+.image-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+    0 0 30px rgba(37,99,235,0.45);
+
+}
+
+/* IMAGE */
+
+.image-card img{
+
+    width:100%;
+
+    height:320px;
+
+    object-fit:contain;
+
+    background:#0f172a;
+
+    display:block;
+
+    transition:0.4s;
+
+    padding:10px;
+
+    transform:rotate(180deg);
+
+}
+
+.image-card:hover img{
+
+    transform:rotate(180deg) scale(1.03);
+
+}
+
+/* CARD CONTENT */
+
+.card-content{
+
+    padding:20px;
+
+}
+
+/* TITLE */
+
+.card-content h3{
+
+    margin-bottom:10px;
+
+    color:#60a5fa;
+
+    font-size:20px;
+
+}
+
+/* TEXT */
+
+.card-content p{
+
+    color:#d1d5db;
+
+    line-height:1.8;
+
+    font-size:14px;
+
+}
+
+/* BUTTON */
+
+.button-area{
+
+    text-align:center;
+
+    margin-top:45px;
+
+}
+
+.home-btn{
+
+    background:#2563eb;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:16px 40px;
+
+    border-radius:35px;
+
+    font-weight:bold;
+
+    display:inline-block;
+
+    transition:0.3s;
+
+}
+
+.home-btn:hover{
+
+    background:white;
+
+    color:#2563eb;
+
+    transform:scale(1.05);
+
+}
+
+/* MOBILE */
+
+@media(max-width:850px){
+
+    .header{
+
+        padding:40px 22px;
+
+    }
+
+    .header h1{
+
+        font-size:32px;
+
+    }
+
+    .content{
+
+        padding:30px 22px;
+
+    }
+
+    .section-title{
+
+        font-size:24px;
+
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+
+    <div class="header">
+
+        <h1>LESSON NOTES</h1>
+
+        <p>
+
+            This section presents prepared lesson notes,
+            teaching activities, reflective observations,
+            and learner-centered instructional materials
+            used during classroom teaching practice.
+
+        </p>
+
+    </div>
+
+    <!-- CONTENT -->
+
+    <div class="content">
+
+        <!-- TITLE -->
+
+        <div class="section-title">
+
+            <i class="fas fa-book-open"></i>
+
+            <h2>Prepared Lesson Notes & Reflections</h2>
+
+        </div>
+
+        <!-- DESCRIPTION -->
+
+        <p class="description">
+
+            The lesson notes below demonstrate classroom
+            preparation, learner activities, reflective
+            practices, teaching strategies, and instructional
+            methods used to improve effective teaching and
+            learner participation during classroom sessions.
+
+        </p>
+
+        <!-- GALLERY -->
+
+        <div class="gallery">
+
+            <!-- IMAGE 1 -->
+
+            <div class="image-card">
+
+                <img src="l1.jpg"
+                alt="Lesson Plan">
+
+                <div class="card-content">
+
+                    <h3>Lesson Plan Preparation</h3>
+
+                    <p>
+
+                        Lesson plan showing subject details,
+                        lesson objectives, learner activities,
+                        and teaching procedures for Computing.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- IMAGE 2 -->
+
+            <div class="image-card">
+
+                <img src="l2.jpg"
+                alt="Learner Reflection">
+
+                <div class="card-content">
+
+                    <h3>Learner Reflection Activities</h3>
+
+                    <p>
+
+                        Reflection on learner participation,
+                        practical exercises, and teaching
+                        strategies used during classroom
+                        interaction.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- IMAGE 3 -->
+
+            <div class="image-card">
+
+                <img src="l3.jpg"
+                alt="Practical Lesson Reflection">
+
+                <div class="card-content">
+
+                    <h3>Practical Lesson Reflection</h3>
+
+                    <p>
+
+                        Reflection on body movement exercises,
+                        learner participation, and effective
+                        classroom engagement activities.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- IMAGE 4 -->
+
+            <div class="image-card">
+
+                <img src="l4.jpg"
+                alt="Question and Reflection">
+
+                <div class="card-content">
+
+                    <h3>Question & Reflection Session</h3>
+
+                    <p>
+
+                        Lesson questions, practical activities,
+                        and reflective teaching practices used
+                        to summarize and evaluate the lesson.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- IMAGE 5 -->
+
+            <div class="image-card">
+
+                <img src="l5.jpg"
+                alt="Computing Lesson">
+
+                <div class="card-content">
+
+                    <h3>Computing Lesson Activities</h3>
+
+                    <p>
+
+                        Computing lesson activities focusing
+                        on learner understanding, class
+                        participation, and instructional
+                        interaction.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- BUTTON -->
+
+        <div class="button-area">
+
+            <a href="index.html" class="home-btn">
+
+                Back To Home
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

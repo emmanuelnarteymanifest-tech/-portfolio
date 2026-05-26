@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Examination & Marking Scheme | Emmanuel Nartey</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+
+    background:
+    linear-gradient(rgba(4,8,20,0.88), rgba(4,8,20,0.94)),
+    url('https://images.unsplash.com/photo-1455390582262-044cdead277a?q=80&w=1400&auto=format&fit=crop');
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    min-height:100vh;
+
+    padding:25px;
+
+    color:white;
+
+}
+
+/* MAIN CONTAINER */
+
+.container{
+
+    width:100%;
+    max-width:1350px;
+
+    margin:auto;
+
+    background:rgba(10,16,28,0.95);
+
+    border-radius:35px;
+
+    overflow:hidden;
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(12px);
+
+    box-shadow:
+    0 0 40px rgba(0,0,0,0.45);
+
+}
+
+/* HEADER */
+
+.header{
+
+    padding:55px 40px;
+
+    text-align:center;
+
+    background:
+    linear-gradient(135deg,#2563eb,#1d4ed8);
+
+}
+
+.header h1{
+
+    font-size:42px;
+
+    letter-spacing:4px;
+
+    margin-bottom:18px;
+
+}
+
+.header p{
+
+    max-width:850px;
+
+    margin:auto;
+
+    line-height:1.9;
+
+    color:#e5e7eb;
+
+    font-size:15px;
+
+}
+
+/* CONTENT */
+
+.content{
+
+    padding:45px;
+
+}
+
+/* SECTION */
+
+.section{
+
+    margin-bottom:70px;
+
+}
+
+/* SECTION TITLE */
+
+.section-title{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:25px;
+
+    color:#60a5fa;
+
+    font-size:30px;
+
+}
+
+.section-title i{
+
+    width:60px;
+
+    height:60px;
+
+    background:rgba(37,99,235,0.15);
+
+    border-radius:16px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:24px;
+
+}
+
+/* DESCRIPTION */
+
+.description{
+
+    color:#d1d5db;
+
+    line-height:2;
+
+    margin-bottom:35px;
+
+    font-size:15px;
+
+}
+
+/* SLIDER */
+
+.slider-container{
+
+    position:relative;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.slider{
+
+    display:flex;
+
+    gap:25px;
+
+    overflow-x:auto;
+
+    scroll-behavior:smooth;
+
+    scrollbar-width:none;
+
+    width:100%;
+
+    padding:10px;
+
+}
+
+.slider::-webkit-scrollbar{
+
+    display:none;
+
+}
+
+/* CARD */
+
+.image-card{
+
+    min-width:320px;
+
+    background:rgba(255,255,255,0.04);
+
+    border:1px solid rgba(255,255,255,0.06);
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    transition:0.4s;
+
+    flex-shrink:0;
+
+}
+
+.image-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+    0 0 30px rgba(37,99,235,0.45);
+
+}
+
+/* IMAGE */
+
+.image-card img{
+
+    width:100%;
+
+    height:420px;
+
+    object-fit:contain;
+
+    background:#0f172a;
+
+    display:block;
+
+    transition:0.4s;
+
+    padding:10px;
+
+}
+
+.image-card:hover img{
+
+    transform:scale(1.03);
+
+}
+
+/* CARD CONTENT */
+
+.card-content{
+
+    padding:20px;
+
+}
+
+/* TITLE */
+
+.card-content h3{
+
+    margin-bottom:10px;
+
+    color:#60a5fa;
+
+    font-size:20px;
+
+}
+
+/* TEXT */
+
+.card-content p{
+
+    color:#d1d5db;
+
+    line-height:1.8;
+
+    font-size:14px;
+
+}
+
+/* BUTTONS */
+
+.slide-btn{
+
+    width:55px;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:24px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+    flex-shrink:0;
+
+}
+
+.slide-btn:hover{
+
+    background:white;
+
+    color:#2563eb;
+
+    transform:scale(1.1);
+
+}
+
+/* HOME BUTTON */
+
+.button-area{
+
+    text-align:center;
+
+    margin-top:40px;
+
+}
+
+.home-btn{
+
+    background:#2563eb;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:16px 40px;
+
+    border-radius:35px;
+
+    font-weight:bold;
+
+    display:inline-block;
+
+    transition:0.3s;
+
+}
+
+.home-btn:hover{
+
+    background:white;
+
+    color:#2563eb;
+
+    transform:scale(1.05);
+
+}
+
+/* MOBILE */
+
+@media(max-width:850px){
+
+    .header{
+
+        padding:40px 22px;
+
+    }
+
+    .header h1{
+
+        font-size:32px;
+
+    }
+
+    .content{
+
+        padding:30px 20px;
+
+    }
+
+    .section-title{
+
+        font-size:24px;
+
+    }
+
+    .image-card{
+
+        min-width:270px;
+
+    }
+
+    .image-card img{
+
+        height:350px;
+
+    }
+
+    .slide-btn{
+
+        width:45px;
+
+        height:45px;
+
+        font-size:20px;
+
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+
+    <div class="header">
+
+        <h1>EXAMINATION & MARKING SCHEME</h1>
+
+        <p>
+
+            This section presents examination papers,
+            assessment materials, and marking schemes
+            used to evaluate learner understanding,
+            performance, and academic progress.
+
+        </p>
+
+    </div>
+
+    <!-- CONTENT -->
+
+    <div class="content">
+
+        <!-- EXAMINATION SECTION -->
+
+        <div class="section">
+
+            <div class="section-title">
+
+                <i class="fas fa-file-alt"></i>
+
+                <h2>Examination Papers</h2>
+
+            </div>
+
+            <p class="description">
+
+                These examination papers were prepared to
+                assess learner understanding, academic
+                performance, and classroom participation
+                during teaching and learning activities.
+
+            </p>
+
+            <div class="slider-container">
+
+                <button class="slide-btn"
+                onclick="moveSlide('examSlider',-1)">
+
+                    ❮
+
+                </button>
+
+                <div class="slider" id="examSlider">
+
+                    <!-- EXAM IMAGES -->
+
+                    <div class="image-card">
+                        <img src="n1.jpg">
+                        <div class="card-content">
+                            <h3>Examination Paper 1</h3>
+                            <p>Assessment paper prepared for learner evaluation.</p>
+                        </div>
+                    </div>
+
+                    <div class="image-card">
+                        <img src="n2.jpg">
+                        <div class="card-content">
+                            <h3>Examination Paper 2</h3>
+                            <p>Structured examination activity for classroom assessment.</p>
+                        </div>
+                    </div>
+
+                    <div class="image-card">
+                        <img src="n3.jpg">
+                        <div class="card-content">
+                            <h3>Examination Paper 3</h3>
+                            <p>Educational examination material used during evaluation.</p>
+                        </div>
+                    </div>
+
+                    <div class="image-card">
+                        <img src="n4.jpg">
+                        <div class="card-content">
+                            <h3>Examination Paper 4</h3>
+                            <p>Classroom examination designed to assess understanding.</p>
+                        </div>
+                    </div>
+
+                    <div class="image-card">
+                        <img src="n5.jpg">
+                        <div class="card-content">
+                            <h3>Examination Paper 5</h3>
+                            <p>Assessment paper promoting academic evaluation.</p>
+                        </div>
+                    </div>
+
+                    <div class="image-card">
+                        <img src="n6.jpg">
+                        <div class="card-content">
+                            <h3>Examination Paper 6</h3>
+                            <p>Prepared examination material for learner assessment.</p>
+                        </div>
+                    </div>
+
+                    <div class="image-card">
+                        <img src="n7.jpg">
+                        <div class="card-content">
+                            <h3>Examination Paper 7</h3>
+                            <p>Educational assessment paper used during testing.</p>
+                        </div>
+                    </div>
+
+                    <div class="image-card">
+                        <img src="n8.jpg">
+                        <div class="card-content">
+                            <h3>Examination Paper 8</h3>
+                            <p>Academic examination paper evaluating learner performance.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button class="slide-btn"
+                onclick="moveSlide('examSlider',1)">
+
+                    ❯
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- MARKING SCHEME SECTION -->
+
+        <div class="section">
+
+            <div class="section-title">
+
+                <i class="fas fa-check-circle"></i>
+
+                <h2>Marking Scheme</h2>
+
+            </div>
+
+            <p class="description">
+
+                These marking schemes were prepared to guide
+                assessment, scoring, learner evaluation,
+                and proper academic grading during examinations.
+
+            </p>
+
+            <div class="slider-container">
+
+                <button class="slide-btn"
+                onclick="moveSlide('schemeSlider',-1)">
+
+                    ❮
+
+                </button>
+
+                <div class="slider" id="schemeSlider">
+
+                    <!-- SCHEME IMAGES -->
+
+                    <div class="image-card">
+                        <img src="z1.jpg">
+                        <div class="card-content">
+                            <h3>Marking Scheme 1</h3>
+                            <p>Official marking guide for examination assessment.</p>
+                        </div>
+                    </div>
+
+                    <div class="image-card">
+                        <img src="z2.jpg">
+                        <div class="card-content">
+                            <h3>Marking Scheme 2</h3>
+                            <p>Structured grading scheme for learner evaluation.</p>
+                        </div>
+                    </div>
+
+                    <div class="image-card">
+                        <img src="z3.jpg">
+                        <div class="card-content">
+                            <h3>Marking Scheme 3</h3>
+                            <p>Assessment scoring guide prepared for examinations.</p>
+                        </div>
+                    </div>
+
+                    <div class="image-card">
+                        <img src="z4.jpg">
+                        <div class="card-content">
+                            <h3>Marking Scheme 4</h3>
+                            <p>Educational marking guide supporting accurate grading.</p>
+                        </div>
+                    </div>
+
+                    <div class="image-card">
+                        <img src="z5.jpg">
+                        <div class="card-content">
+                            <h3>Marking Scheme 5</h3>
+                            <p>Professional scoring material used during assessment.</p>
+                        </div>
+                    </div>
+
+                    <div class="image-card">
+                        <img src="z6.jpg">
+                        <div class="card-content">
+                            <h3>Marking Scheme 6</h3>
+                            <p>Academic grading guide prepared for learner evaluation.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button class="slide-btn"
+                onclick="moveSlide('schemeSlider',1)">
+
+                    ❯
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- HOME BUTTON -->
+
+        <div class="button-area">
+
+            <a href="index.html" class="home-btn">
+
+                Back To Home
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+function moveSlide(sliderId, direction){
+
+    const slider = document.getElementById(sliderId);
+
+    const cardWidth = 345;
+
+    slider.scrollBy({
+        left: direction * cardWidth,
+        behavior: 'smooth'
+    });
+
+}
+
+</script>
+
+</body>
+</html>

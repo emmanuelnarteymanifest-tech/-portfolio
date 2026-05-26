@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Reflective Practice | Emmanuel Nartey</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+
+    background:
+    linear-gradient(rgba(4,8,20,0.88), rgba(4,8,20,0.94)),
+    url('https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=1400&auto=format&fit=crop');
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    min-height:100vh;
+
+    padding:25px;
+
+    color:white;
+
+}
+
+/* MAIN CONTAINER */
+
+.container{
+
+    width:100%;
+    max-width:1200px;
+
+    margin:auto;
+
+    background:rgba(10,16,28,0.95);
+
+    border-radius:35px;
+
+    overflow:hidden;
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    box-shadow:
+    0 0 40px rgba(0,0,0,0.45);
+
+    backdrop-filter:blur(12px);
+
+}
+
+/* HEADER */
+
+.header{
+
+    padding:55px 40px;
+
+    text-align:center;
+
+    background:
+    linear-gradient(135deg,#2563eb,#1d4ed8);
+
+}
+
+.header h1{
+
+    font-size:42px;
+
+    letter-spacing:4px;
+
+    margin-bottom:18px;
+
+}
+
+.header p{
+
+    max-width:850px;
+
+    margin:auto;
+
+    line-height:1.9;
+
+    color:#e5e7eb;
+
+    font-size:15px;
+
+}
+
+/* CONTENT */
+
+.content{
+
+    padding:45px;
+
+}
+
+/* SECTION */
+
+.section{
+
+    margin-bottom:40px;
+
+}
+
+/* SECTION TITLE */
+
+.section-title{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:20px;
+
+    color:#60a5fa;
+
+    font-size:28px;
+
+}
+
+.section-title i{
+
+    width:55px;
+
+    height:55px;
+
+    background:rgba(37,99,235,0.15);
+
+    border-radius:15px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:22px;
+
+}
+
+/* TEXT */
+
+.section p{
+
+    color:#d1d5db;
+
+    line-height:2;
+
+    font-size:15px;
+
+}
+
+/* REFLECTION BOX */
+
+.reflection-box{
+
+    margin-top:25px;
+
+    background:rgba(255,255,255,0.04);
+
+    border-left:5px solid #60a5fa;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    line-height:1.9;
+
+    color:#e5e7eb;
+
+}
+
+/* GRID */
+
+.practice-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+
+    gap:22px;
+
+    margin-top:30px;
+
+}
+
+/* CARD */
+
+.practice-card{
+
+    background:rgba(255,255,255,0.04);
+
+    border:1px solid rgba(255,255,255,0.06);
+
+    border-radius:22px;
+
+    padding:28px 22px;
+
+    transition:0.4s;
+
+}
+
+.practice-card:hover{
+
+    transform:translateY(-10px);
+
+    background:
+    linear-gradient(135deg,#2563eb,#1d4ed8);
+
+    box-shadow:
+    0 0 25px rgba(37,99,235,0.45);
+
+}
+
+/* ICON */
+
+.practice-card i{
+
+    font-size:40px;
+
+    color:#60a5fa;
+
+    margin-bottom:18px;
+
+}
+
+.practice-card:hover i{
+
+    color:white;
+
+}
+
+/* TITLE */
+
+.practice-card h3{
+
+    margin-bottom:12px;
+
+    font-size:20px;
+
+}
+
+/* TEXT */
+
+.practice-card p{
+
+    color:#d1d5db;
+
+    line-height:1.8;
+
+    font-size:14px;
+
+}
+
+.practice-card:hover p{
+
+    color:white;
+
+}
+
+/* BUTTON */
+
+.button-area{
+
+    text-align:center;
+
+    padding-top:20px;
+
+}
+
+.home-btn{
+
+    background:#2563eb;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:16px 40px;
+
+    border-radius:35px;
+
+    font-weight:bold;
+
+    display:inline-block;
+
+    transition:0.3s;
+
+}
+
+.home-btn:hover{
+
+    background:white;
+
+    color:#2563eb;
+
+    transform:scale(1.05);
+
+}
+
+/* MOBILE */
+
+@media(max-width:850px){
+
+    .header{
+
+        padding:40px 22px;
+
+    }
+
+    .header h1{
+
+        font-size:32px;
+
+    }
+
+    .content{
+
+        padding:30px 22px;
+
+    }
+
+    .section-title{
+
+        font-size:22px;
+
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+
+    <div class="header">
+
+        <h1>REFLECTIVE PRACTICE</h1>
+
+        <p>
+
+            Reflective practice is an important part of teaching
+            and professional development. It helps educators
+            evaluate their teaching methods, classroom experiences,
+            and learner outcomes in order to improve future
+            teaching and learning.
+
+        </p>
+
+    </div>
+
+    <!-- CONTENT -->
+
+    <div class="content">
+
+        <!-- INTRODUCTION -->
+
+        <div class="section">
+
+            <div class="section-title">
+
+                <i class="fas fa-lightbulb"></i>
+
+                <h2>Meaning of Reflective Practice</h2>
+
+            </div>
+
+            <p>
+
+                Reflective practice refers to the process through
+                which teachers critically examine their teaching
+                methods, classroom interactions, strengths,
+                weaknesses, and learner responses in order to
+                improve professional effectiveness. According to
+                Donald Schön, reflective practice involves thinking
+                deeply about experiences before, during, and after
+                teaching activities to promote continuous growth
+                and improvement.
+
+            </p>
+
+            <br>
+
+            <p>
+
+                Through reflective practice, teachers are able to
+                identify successful teaching strategies, challenges,
+                and areas that need improvement. This process
+                encourages creativity, problem-solving, self-awareness,
+                and better decision-making in the classroom.
+
+            </p>
+
+        </div>
+
+        <!-- MY REFLECTION -->
+
+        <div class="section">
+
+            <div class="section-title">
+
+                <i class="fas fa-user-graduate"></i>
+
+                <h2>My Reflection</h2>
+
+            </div>
+
+            <p>
+
+                During my teaching experience, I realized that
+                learners participate actively when lessons are
+                practical, interactive, and connected to real-life
+                situations. I observed that students become more
+                confident when they are encouraged to ask questions,
+                express ideas freely, and collaborate with others.
+
+            </p>
+
+            <br>
+
+            <p>
+
+                I also reflected on the importance of patience,
+                proper classroom management, communication skills,
+                and effective lesson delivery. Through observation
+                and interaction with learners, I learned that every
+                student has unique learning abilities and therefore
+                requires motivation, guidance, and support to
+                succeed academically.
+
+            </p>
+
+            <!-- REFLECTION BOX -->
+
+            <div class="reflection-box">
+
+                “Reflective practice helps teachers transform
+                experiences into opportunities for growth,
+                improvement, and professional excellence.”
+
+            </div>
+
+        </div>
+
+        <!-- IMPORTANCE -->
+
+        <div class="section">
+
+            <div class="section-title">
+
+                <i class="fas fa-star"></i>
+
+                <h2>Importance of Reflective Practice</h2>
+
+            </div>
+
+            <!-- GRID -->
+
+            <div class="practice-grid">
+
+                <div class="practice-card">
+
+                    <i class="fas fa-chart-line"></i>
+
+                    <h3>Professional Growth</h3>
+
+                    <p>
+
+                        Helps teachers improve teaching methods
+                        and classroom effectiveness continuously.
+
+                    </p>
+
+                </div>
+
+                <div class="practice-card">
+
+                    <i class="fas fa-users"></i>
+
+                    <h3>Better Relationships</h3>
+
+                    <p>
+
+                        Encourages positive interactions between
+                        teachers and learners.
+
+                    </p>
+
+                </div>
+
+                <div class="practice-card">
+
+                    <i class="fas fa-brain"></i>
+
+                    <h3>Critical Thinking</h3>
+
+                    <p>
+
+                        Promotes problem-solving and thoughtful
+                        decision-making in teaching.
+
+                    </p>
+
+                </div>
+
+                <div class="practice-card">
+
+                    <i class="fas fa-book-reader"></i>
+
+                    <h3>Improved Learning</h3>
+
+                    <p>
+
+                        Enhances learner participation and academic
+                        understanding in the classroom.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- CONCLUSION -->
+
+        <div class="section">
+
+            <div class="section-title">
+
+                <i class="fas fa-check-circle"></i>
+
+                <h2>Conclusion</h2>
+
+            </div>
+
+            <p>
+
+                Reflective practice is an essential tool for every
+                professional teacher because it promotes continuous
+                learning, self-improvement, and effective teaching.
+                Through reflection, teachers become more aware of
+                their strengths and weaknesses while developing
+                better strategies to support learners academically,
+                socially, and emotionally.
+
+            </p>
+
+        </div>
+
+        <!-- BUTTON -->
+
+        <div class="button-area">
+
+            <a href="index.html" class="home-btn">
+
+                Back To Home
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

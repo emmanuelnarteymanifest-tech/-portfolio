@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Internship Record Book | Emmanuel Nartey</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+
+    background:
+    linear-gradient(rgba(3,8,20,0.88), rgba(3,8,20,0.94)),
+    url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=1400&auto=format&fit=crop');
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    min-height:100vh;
+
+    padding:25px;
+
+    color:white;
+
+}
+
+/* MAIN CONTAINER */
+
+.container{
+
+    width:100%;
+    max-width:1300px;
+
+    margin:auto;
+
+    background:rgba(10,16,28,0.95);
+
+    border-radius:35px;
+
+    overflow:hidden;
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(12px);
+
+    box-shadow:
+    0 0 40px rgba(0,0,0,0.45);
+
+}
+
+/* HEADER */
+
+.header{
+
+    padding:55px 40px;
+
+    text-align:center;
+
+    background:
+    linear-gradient(135deg,#2563eb,#1d4ed8);
+
+}
+
+.header h1{
+
+    font-size:42px;
+
+    letter-spacing:4px;
+
+    margin-bottom:18px;
+
+}
+
+.header p{
+
+    max-width:850px;
+
+    margin:auto;
+
+    line-height:1.9;
+
+    color:#e5e7eb;
+
+    font-size:15px;
+
+}
+
+/* CONTENT */
+
+.content{
+
+    padding:45px;
+
+}
+
+/* SECTION TITLE */
+
+.section-title{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:30px;
+
+    color:#60a5fa;
+
+    font-size:30px;
+
+}
+
+.section-title i{
+
+    width:60px;
+
+    height:60px;
+
+    background:rgba(37,99,235,0.15);
+
+    border-radius:16px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:24px;
+
+}
+
+/* DESCRIPTION */
+
+.description{
+
+    color:#d1d5db;
+
+    line-height:2;
+
+    margin-bottom:35px;
+
+    font-size:15px;
+
+}
+
+/* GALLERY */
+
+.gallery{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+
+}
+
+/* CARD */
+
+.image-card{
+
+    background:rgba(255,255,255,0.04);
+
+    border:1px solid rgba(255,255,255,0.06);
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    transition:0.4s;
+
+}
+
+.image-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+    0 0 30px rgba(37,99,235,0.45);
+
+}
+
+/* IMAGE */
+
+.image-card img{
+
+    width:100%;
+
+    height:320px;
+
+    object-fit:contain;
+
+    background:#0f172a;
+
+    display:block;
+
+    transition:0.4s;
+
+    padding:10px;
+
+}
+
+.image-card:hover img{
+
+    transform:scale(1.03);
+
+}
+
+/* CARD CONTENT */
+
+.card-content{
+
+    padding:20px;
+
+}
+
+/* TITLE */
+
+.card-content h3{
+
+    margin-bottom:10px;
+
+    color:#60a5fa;
+
+    font-size:20px;
+
+}
+
+/* TEXT */
+
+.card-content p{
+
+    color:#d1d5db;
+
+    line-height:1.8;
+
+    font-size:14px;
+
+}
+
+/* BUTTON */
+
+.button-area{
+
+    text-align:center;
+
+    margin-top:45px;
+
+}
+
+.home-btn{
+
+    background:#2563eb;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:16px 40px;
+
+    border-radius:35px;
+
+    font-weight:bold;
+
+    display:inline-block;
+
+    transition:0.3s;
+
+}
+
+.home-btn:hover{
+
+    background:white;
+
+    color:#2563eb;
+
+    transform:scale(1.05);
+
+}
+
+/* MOBILE */
+
+@media(max-width:850px){
+
+    .header{
+
+        padding:40px 22px;
+
+    }
+
+    .header h1{
+
+        font-size:32px;
+
+    }
+
+    .content{
+
+        padding:30px 22px;
+
+    }
+
+    .section-title{
+
+        font-size:24px;
+
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+
+    <div class="header">
+
+        <h1>INTERNSHIP RECORD BOOK</h1>
+
+        <p>
+
+            This section presents evaluation forms,
+            supervision reports, classroom assessments,
+            and internship experiences gained during
+            teaching practice and professional training.
+
+        </p>
+
+    </div>
+
+    <!-- CONTENT -->
+
+    <div class="content">
+
+        <!-- TITLE -->
+
+        <div class="section-title">
+
+            <i class="fas fa-briefcase"></i>
+
+            <h2>Internship Evaluations & Assessments</h2>
+
+        </div>
+
+        <!-- DESCRIPTION -->
+
+        <p class="description">
+
+            During the internship programme, several
+            evaluation and supervision exercises were
+            conducted to assess teaching effectiveness,
+            classroom management, communication skills,
+            learner engagement, and professional conduct.
+            The forms below represent official internship
+            assessments and professional evaluations.
+
+        </p>
+
+        <!-- GALLERY -->
+
+        <div class="gallery">
+
+            <!-- IMAGE 1 -->
+
+            <div class="image-card">
+
+                <img src="a1.jpg"
+                alt="Head of School Evaluation Form">
+
+                <div class="card-content">
+
+                    <h3>Head of School Evaluation</h3>
+
+                    <p>
+
+                        Evaluation form completed by the
+                        Head of School assessing teaching
+                        performance, communication skills,
+                        subject mastery, and overall
+                        internship success.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- IMAGE 2 -->
+
+            <div class="image-card">
+
+                <img src="a2.jpg"
+                alt="Intern Teaching Evaluation Form">
+
+                <div class="card-content">
+
+                    <h3>Intern Teaching Evaluation</h3>
+
+                    <p>
+
+                        Assessment of lesson delivery,
+                        lesson objectives, classroom
+                        introduction, and learner
+                        engagement during teaching
+                        practice supervision.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- IMAGE 3 -->
+
+            <div class="image-card">
+
+                <img src="a3.jpg"
+                alt="Classroom Management Assessment">
+
+                <div class="card-content">
+
+                    <h3>Classroom Management Assessment</h3>
+
+                    <p>
+
+                        Evaluation of classroom management,
+                        learner feedback, teaching methods,
+                        and lesson closure during internship
+                        observation.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- IMAGE 4 -->
+
+            <div class="image-card">
+
+                <img src="a4.jpg"
+                alt="Mentor Evaluation Form">
+
+                <div class="card-content">
+
+                    <h3>Mentor Evaluation Form</h3>
+
+                    <p>
+
+                        Mentor’s assessment of punctuality,
+                        professionalism, communication,
+                        teaching effectiveness, and overall
+                        professional conduct.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- BUTTON -->
+
+        <div class="button-area">
+
+            <a href="index.html" class="home-btn">
+
+                Back To Home
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

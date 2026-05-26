@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Curriculum Vitae | Emmanuel Nartey</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+
+    background:
+    linear-gradient(rgba(4,8,20,0.88), rgba(4,8,20,0.94)),
+    url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1400&auto=format&fit=crop');
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    min-height:100vh;
+
+    padding:25px;
+
+    color:white;
+
+}
+
+/* MAIN CONTAINER */
+
+.container{
+
+    width:100%;
+    max-width:1250px;
+
+    margin:auto;
+
+    background:rgba(10,16,28,0.95);
+
+    border-radius:35px;
+
+    overflow:hidden;
+
+    display:grid;
+
+    grid-template-columns:340px 1fr;
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(12px);
+
+    box-shadow:
+    0 0 40px rgba(0,0,0,0.45);
+
+}
+
+/* SIDEBAR */
+
+.sidebar{
+
+    background:
+    linear-gradient(180deg,#0f172a,#1e293b,#2563eb);
+
+    padding:40px 25px;
+
+}
+
+/* IMAGE */
+
+.profile-image{
+
+    width:220px;
+
+    height:220px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    object-position:top;
+
+    border:6px solid white;
+
+    padding:5px;
+
+    display:block;
+
+    margin:auto;
+
+    background:white;
+
+    box-shadow:
+    0 0 25px rgba(255,255,255,0.35);
+
+}
+
+/* NAME */
+
+.name{
+
+    text-align:center;
+
+    margin-top:25px;
+
+    font-size:32px;
+
+    line-height:1.3;
+
+}
+
+/* PROFESSION */
+
+.job{
+
+    text-align:center;
+
+    margin-top:10px;
+
+    color:#bfdbfe;
+
+    letter-spacing:4px;
+
+    font-size:14px;
+
+    font-weight:bold;
+
+}
+
+/* CONTACT */
+
+.contact{
+
+    margin-top:35px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+/* CONTACT ITEM */
+
+.contact-item{
+
+    background:rgba(255,255,255,0.08);
+
+    border-radius:16px;
+
+    padding:16px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+/* EMAIL FIX */
+
+.email-box{
+
+    align-items:flex-start;
+
+}
+
+.email-text{
+
+    word-break:break-word;
+
+    overflow-wrap:break-word;
+
+    font-size:13px;
+
+    line-height:1.6;
+
+}
+
+/* ICON */
+
+.contact-item i{
+
+    width:45px;
+
+    height:45px;
+
+    min-width:45px;
+
+    background:rgba(255,255,255,0.12);
+
+    border-radius:12px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#93c5fd;
+
+}
+
+/* SKILLS */
+
+.skills{
+
+    margin-top:35px;
+
+}
+
+.skills h2{
+
+    margin-bottom:20px;
+
+    color:#60a5fa;
+
+}
+
+/* SKILL */
+
+.skill{
+
+    margin-bottom:18px;
+
+}
+
+.skill p{
+
+    margin-bottom:8px;
+
+    font-size:14px;
+
+}
+
+/* BAR */
+
+.bar{
+
+    width:100%;
+
+    height:10px;
+
+    background:rgba(255,255,255,0.12);
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+/* FILL */
+
+.fill{
+
+    height:100%;
+
+    background:#60a5fa;
+
+    border-radius:20px;
+
+}
+
+/* MAIN CONTENT */
+
+.main{
+
+    padding:45px 40px;
+
+}
+
+/* TITLE */
+
+.main-title{
+
+    font-size:42px;
+
+    color:#60a5fa;
+
+    margin-bottom:35px;
+
+    letter-spacing:4px;
+
+}
+
+/* SECTION */
+
+.section{
+
+    margin-bottom:40px;
+
+}
+
+/* SECTION TITLE */
+
+.section-title{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:20px;
+
+    color:#60a5fa;
+
+    font-size:28px;
+
+}
+
+.section-title i{
+
+    width:55px;
+
+    height:55px;
+
+    background:rgba(37,99,235,0.15);
+
+    border-radius:15px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+/* TEXT */
+
+.section p{
+
+    color:#d1d5db;
+
+    line-height:2;
+
+    font-size:15px;
+
+}
+
+/* TIMELINE */
+
+.timeline{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+/* CARD */
+
+.timeline-card{
+
+    background:rgba(255,255,255,0.04);
+
+    border:1px solid rgba(255,255,255,0.06);
+
+    border-radius:20px;
+
+    padding:22px;
+
+    transition:0.4s;
+
+}
+
+.timeline-card:hover{
+
+    transform:translateY(-5px);
+
+    background:
+    linear-gradient(135deg,#2563eb,#1d4ed8);
+
+}
+
+/* YEAR */
+
+.timeline-card h3{
+
+    margin-bottom:10px;
+
+    color:#60a5fa;
+
+}
+
+.timeline-card:hover h3{
+
+    color:white;
+
+}
+
+.timeline-card p{
+
+    color:#d1d5db;
+
+    line-height:1.8;
+
+}
+
+.timeline-card:hover p{
+
+    color:white;
+
+}
+
+/* BUTTON */
+
+.button-area{
+
+    text-align:center;
+
+    margin-top:40px;
+
+}
+
+.home-btn{
+
+    background:#2563eb;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:16px 40px;
+
+    border-radius:35px;
+
+    font-weight:bold;
+
+    display:inline-block;
+
+    transition:0.3s;
+
+}
+
+.home-btn:hover{
+
+    background:white;
+
+    color:#2563eb;
+
+    transform:scale(1.05);
+
+}
+
+/* MOBILE */
+
+@media(max-width:950px){
+
+    .container{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .sidebar{
+
+        padding:35px 22px;
+
+    }
+
+    .main{
+
+        padding:35px 22px;
+
+    }
+
+    .profile-image{
+
+        width:190px;
+
+        height:190px;
+
+    }
+
+    .main-title{
+
+        font-size:32px;
+
+        text-align:center;
+
+    }
+
+    .section-title{
+
+        font-size:22px;
+
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <!-- IMAGE -->
+
+        <img src="photo_2026-05-26_16-08-19.jpg"
+        alt="Emmanuel Nartey"
+        class="profile-image">
+
+        <!-- NAME -->
+
+        <h1 class="name">
+
+            EMMANUEL<br>NARTEY
+
+        </h1>
+
+        <!-- JOB -->
+
+        <p class="job">
+
+            WEB DEVELOPER
+
+        </p>
+
+        <!-- CONTACT -->
+
+        <div class="contact">
+
+            <!-- EMAIL -->
+
+            <div class="contact-item email-box">
+
+                <i class="fas fa-envelope"></i>
+
+                <span class="email-text">
+                    emmanuelnarteymanifest@gmail.com
+                </span>
+
+            </div>
+
+            <!-- WHATSAPP -->
+
+            <div class="contact-item">
+
+                <i class="fab fa-whatsapp"></i>
+
+                <span>
+                    +233 55 813 2640
+                </span>
+
+            </div>
+
+            <!-- LOCATION -->
+
+            <div class="contact-item">
+
+                <i class="fas fa-map-marker-alt"></i>
+
+                <span>
+                    Ghana
+                </span>
+
+            </div>
+
+        </div>
+
+        <!-- SKILLS -->
+
+        <div class="skills">
+
+            <h2>Professional Skills</h2>
+
+            <div class="skill">
+
+                <p>HTML & CSS</p>
+
+                <div class="bar">
+
+                    <div class="fill" style="width:95%"></div>
+
+                </div>
+
+            </div>
+
+            <div class="skill">
+
+                <p>Responsive Design</p>
+
+                <div class="bar">
+
+                    <div class="fill" style="width:90%"></div>
+
+                </div>
+
+            </div>
+
+            <div class="skill">
+
+                <p>Frontend Development</p>
+
+                <div class="bar">
+
+                    <div class="fill" style="width:88%"></div>
+
+                </div>
+
+            </div>
+
+            <div class="skill">
+
+                <p>UI Design</p>
+
+                <div class="bar">
+
+                    <div class="fill" style="width:85%"></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- MAIN CONTENT -->
+
+    <div class="main">
+
+        <h1 class="main-title">
+
+            CURRICULUM VITAE
+
+        </h1>
+
+        <!-- PROFILE -->
+
+        <div class="section">
+
+            <div class="section-title">
+
+                <i class="fas fa-user"></i>
+
+                <h2>Profile</h2>
+
+            </div>
+
+            <p>
+
+                Emmanuel Nartey is a passionate and creative
+                Web Developer dedicated to building responsive,
+                professional, and user-friendly websites.
+                He is highly motivated, disciplined, and
+                committed to continuous learning and professional
+                growth.
+
+            </p>
+
+        </div>
+
+        <!-- EDUCATION -->
+
+        <div class="section">
+
+            <div class="section-title">
+
+                <i class="fas fa-graduation-cap"></i>
+
+                <h2>Educational Background</h2>
+
+            </div>
+
+            <div class="timeline">
+
+                <div class="timeline-card">
+
+                    <h3>Senior High School</h3>
+
+                    <p>
+
+                        Successfully completed secondary education
+                        with focus on discipline and academic
+                        excellence.
+
+                    </p>
+
+                </div>
+
+                <div class="timeline-card">
+
+                    <h3>Tertiary Education</h3>
+
+                    <p>
+
+                        Pursued higher education and developed
+                        professional skills in technology and
+                        innovation.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- EXPERIENCE -->
+
+        <div class="section">
+
+            <div class="section-title">
+
+                <i class="fas fa-briefcase"></i>
+
+                <h2>Experience</h2>
+
+            </div>
+
+            <div class="timeline">
+
+                <div class="timeline-card">
+
+                    <h3>Frontend Development</h3>
+
+                    <p>
+
+                        Experienced in creating responsive and
+                        visually attractive websites using modern
+                        frontend technologies.
+
+                    </p>
+
+                </div>
+
+                <div class="timeline-card">
+
+                    <h3>Creative UI Design</h3>
+
+                    <p>
+
+                        Skilled in designing clean, modern,
+                        and engaging user interfaces.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- OBJECTIVE -->
+
+        <div class="section">
+
+            <div class="section-title">
+
+                <i class="fas fa-bullseye"></i>
+
+                <h2>Career Objective</h2>
+
+            </div>
+
+            <p>
+
+                To utilize my knowledge, creativity, and
+                technical skills in building innovative digital
+                solutions while contributing positively to
+                organizational growth and professional excellence.
+
+            </p>
+
+        </div>
+
+        <!-- BUTTON -->
+
+        <div class="button-area">
+
+            <a href="index.html" class="home-btn">
+
+                Back To Home
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
